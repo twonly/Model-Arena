@@ -128,6 +128,12 @@ export default async function Landing({
       </section>
       <section className="border-t border-line py-10">
         <h2 className="mb-6 text-2xl font-bold">{en ? "Model news" : "模型动态"}</h2>
+        <article className="mb-5 rounded-lg border border-line bg-card p-6">
+          <p className="text-sm text-faint">2026-11-07 · {en ? "Original image comparison" : "原创图文对照"}</p>
+          <h3 className="my-3 text-xl font-bold"><Link href={h("/guides/kimi-hy4-creator-comparison")}>{en ? "Kimi K3, K3.1 Pro Highspeed and Hy4 in two hands-on comparisons" : "Kimi K3、K3.1 Pro 高速版与混元 4，两轮实测图文报告"}</Link></h3>
+          <p>{en ? "Nine tasks in each round, with real model outputs, enlarged details and Xiaoyi’s saved commentary. Blender, web scenes, visual differences and cycling pelicans, including the failed pagoda attempts." : "两轮各九题，配真实作品、细节放大和小伊保存的点评。看 Blender、网页、找不同和鹈鹕骑车，也保留宝塔未交付的记录。"}</p>
+          <Link className="mt-4 inline-block font-bold underline" href={h("/guides/kimi-hy4-creator-comparison")}>{en ? "Read the illustrated comparison" : "查看图文对照报告"} →</Link>
+        </article>
         <article className="rounded-lg border border-line bg-card p-6">
           <p className="text-sm text-faint">2026-11-04 · {en ? "Official launch analysis" : "官方资料 · 发布解读"}</p>
           <h3 className="my-3 text-xl font-bold"><Link href={h("/guides/tencent-hy4")}>{en ? "Tencent Hy4 launches: vision, agents and benchmarks" : "腾讯 Hy4 正式发布：视觉、电脑操作与 Benchmark 解读"}</Link></h3>

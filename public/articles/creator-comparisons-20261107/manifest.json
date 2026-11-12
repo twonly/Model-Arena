@@ -1,0 +1,2803 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-07",
+  "assetBase": "/articles/creator-comparisons-20261107/",
+  "scope": "Image-only documentary report for two creator evaluation comparisons; no video or source projects are published.",
+  "processingPolicy": {
+    "maximumDimension": 1600,
+    "jpegQuality": 90,
+    "pngLossless": true,
+    "generativeImageEditing": false,
+    "sourceArtifactsChanged": false
+  },
+  "modelSlots": {
+    "kimi": {
+      "a": "k3",
+      "b": "k3.1-pro-highspeed"
+    },
+    "hy4": {
+      "a": "tencent/hy4",
+      "b": "k3.1-pro-highspeed"
+    }
+  },
+  "figures": {
+    "kimi-bookshelf": {
+      "id": "kimi-bookshelf",
+      "caseId": "bookshelf",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-bookshelf-a-800mm",
+              "path": "/articles/creator-comparisons-20261107/kimi-bookshelf-a-800mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 33146,
+              "sha256": "d63655b89e502c5bf7a8253bf12ae44016f0d4b83949910e8ff2d6b699722c27",
+              "altZh": "Kimi K3 · 800 毫米书架，模型原始渲染",
+              "altEn": "Kimi K3 · 800 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/assets/a/bookshelf/final.png",
+                  "sha256": "30a6958d79535d24a99380c81e3a7722c1cba7c1260abe43075c34eac8df0a9e",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            },
+            {
+              "key": "kimi-bookshelf-a-1000mm",
+              "path": "/articles/creator-comparisons-20261107/kimi-bookshelf-a-1000mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 35823,
+              "sha256": "0e47ac90bd7ec8fa5a944516ba9eebab18100f5c417ada86c7ad17c2755f5dbc",
+              "altZh": "Kimi K3 · 1000 毫米书架，模型原始渲染",
+              "altEn": "Kimi K3 · 1000 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/assets/a/bookshelf/wide.png",
+                  "sha256": "3b90a04fef1e724df90dba941496e0afaa0803a46be43cd6abf9dac824410a44",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-bookshelf-b-800mm",
+              "path": "/articles/creator-comparisons-20261107/kimi-bookshelf-b-800mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 55730,
+              "sha256": "465441ff3d0b8300b53276a29a9b022e1d880dd6c9af3b63922f8e4bfa6d114b",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 800 毫米书架，模型原始渲染",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · 800 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/assets/b/bookshelf/final.png",
+                  "sha256": "17c826bb983c7c5e368225e8ec73e052bc2f7736ffb0d4700963eb79fa49b40c",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "kimi-bookshelf-b-1000mm",
+              "path": "/articles/creator-comparisons-20261107/kimi-bookshelf-b-1000mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 61164,
+              "sha256": "52a549f8abf5e3cfb890548f8cf9c1f1b39ac82f1d9a7723144fb06bdc3b719b",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 1000 毫米书架，模型原始渲染",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · 1000 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/assets/b/bookshelf/wide.png",
+                  "sha256": "b1c78a43cc649b787ef5a04848d1f50bf45dd7d3b4d819ff53e0d47d51a35c2d",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": [
+        {
+          "key": "kimi-bookshelf-a-grain-detail",
+          "path": "/articles/creator-comparisons-20261107/kimi-bookshelf-a-grain-detail.jpg",
+          "width": 1280,
+          "height": 720,
+          "bytes": 33146,
+          "sha256": "d63655b89e502c5bf7a8253bf12ae44016f0d4b83949910e8ff2d6b699722c27",
+          "altZh": "Kimi K3 · 书架材质检查近景",
+          "altEn": "Kimi K3 · Bookshelf material inspection close-up",
+          "provenance": {
+            "zh": "复用已审阅文章的书架材质检查近景，取自冻结作品的协调者导览，不是作者原始相机。",
+            "en": "Reused bookshelf material inspection from the reviewed article, captured through a coordinator camera on the frozen artifact rather than the authored camera."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/bookshelf-grain-a.png",
+              "sha256": "30a6958d79535d24a99380c81e3a7722c1cba7c1260abe43075c34eac8df0a9e",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "reencode",
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "bookshelf",
+          "roundId": "kimi",
+          "slot": "a",
+          "modelId": "k3",
+          "captureProof": {
+            "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/evidence.json",
+            "sha256": "7edad9a3f7a7e86ed16b9e82938a29a653cb1aafe63ab10dff9e574e0536de44",
+            "captureMethod": "直接保留作者首交渲染 PNG 的原始字节。",
+            "samplingTimeSeconds": null,
+            "view": null,
+            "originalArtworkSha256": "30a6958d79535d24a99380c81e3a7722c1cba7c1260abe43075c34eac8df0a9e",
+            "originalSourceRef": "assets/a/bookshelf/final.png"
+          }
+        },
+        {
+          "key": "kimi-bookshelf-b-grain-detail",
+          "path": "/articles/creator-comparisons-20261107/kimi-bookshelf-b-grain-detail.jpg",
+          "width": 1280,
+          "height": 720,
+          "bytes": 55730,
+          "sha256": "465441ff3d0b8300b53276a29a9b022e1d880dd6c9af3b63922f8e4bfa6d114b",
+          "altZh": "Kimi K3.1 Pro（Highspeed） · 书架材质检查近景",
+          "altEn": "Kimi K3.1 Pro (Highspeed) · Bookshelf material inspection close-up",
+          "provenance": {
+            "zh": "复用已审阅文章的书架材质检查近景，取自冻结作品的协调者导览，不是作者原始相机。",
+            "en": "Reused bookshelf material inspection from the reviewed article, captured through a coordinator camera on the frozen artifact rather than the authored camera."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/bookshelf-grain-b.png",
+              "sha256": "17c826bb983c7c5e368225e8ec73e052bc2f7736ffb0d4700963eb79fa49b40c",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "reencode",
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "bookshelf",
+          "roundId": "kimi",
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "captureProof": {
+            "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/evidence.json",
+            "sha256": "7edad9a3f7a7e86ed16b9e82938a29a653cb1aafe63ab10dff9e574e0536de44",
+            "captureMethod": "直接保留作者首交渲染 PNG 的原始字节。",
+            "samplingTimeSeconds": null,
+            "view": null,
+            "originalArtworkSha256": "17c826bb983c7c5e368225e8ec73e052bc2f7736ffb0d4700963eb79fa49b40c",
+            "originalSourceRef": "assets/b/bookshelf/final.png"
+          }
+        }
+      ]
+    },
+    "kimi-creator-web3d": {
+      "id": "kimi-creator-web3d",
+      "caseId": "creator-web3d",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-creator-web3d-a-scene",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-web3d-a-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 167670,
+              "sha256": "93a8304bffd48ac72783e9b8ad0f2eb1145e4f2b4fa64b9b1b24c5dd7c4f04c2",
+              "altZh": "Kimi K3 · 海底洗衣店原作初始机位",
+              "altEn": "Kimi K3 · Underwater laundromat, original opening camera",
+              "provenance": {
+                "zh": "原作浏览器截图，保留作者初始机位；不宣称两作机位对齐。",
+                "en": "Original browser capture preserving the authored opening camera; camera alignment is not claimed."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/captures/a/web3d-front.png",
+                  "sha256": "19f3dae803e46e7058b2870e86ca7fbf63a2e0ab5d0a0487a52d6993a727e6ab",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-web3d",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-creator-web3d-b-scene",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-web3d-b-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 158788,
+              "sha256": "f8dcb8c4edf2786529607c552dcd9a49f6c608abff8ec1cfe4d2ad626f8d0014",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 海底洗衣店原作初始机位",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Underwater laundromat, original opening camera",
+              "provenance": {
+                "zh": "原作浏览器截图，保留作者初始机位；不宣称两作机位对齐。",
+                "en": "Original browser capture preserving the authored opening camera; camera alignment is not claimed."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/captures/b/web3d-front.png",
+                  "sha256": "2d7644d3ce407037427bbf1e6261898340df8ae5e06c95495ce5570510d6245e",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-web3d",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": [
+        {
+          "key": "kimi-creator-web3d-a-washer-k3",
+          "path": "/articles/creator-comparisons-20261107/kimi-creator-web3d-a-washer-k3.jpg",
+          "width": 1280,
+          "height": 720,
+          "bytes": 143980,
+          "sha256": "cb732a590cb64afe279b9a58c3ed28b9f31762068a7fb5453a264ef6fbf71599",
+          "altZh": "K3 洗衣机侧面近景",
+          "altEn": "K3 washer side close-up",
+          "provenance": {
+            "zh": "复用已审阅文章的原作检查截图；保留该次检查的时刻和机位，原始采集说明可由来源记录追溯。",
+            "en": "Reused original-artifact inspection capture from the reviewed article, preserving its inspection time and camera; the original capture record is traceable."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/web3d-washer-a.png",
+              "sha256": "e3b5271188a421bef0a10c02c1ab2c5cb80f89d9e3aceb4d6452b49c9d3c64bb",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "reencode",
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "creator-web3d",
+          "roundId": "kimi",
+          "slot": "a",
+          "modelId": "k3",
+          "captureProof": {
+            "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/evidence.json",
+            "sha256": "7edad9a3f7a7e86ed16b9e82938a29a653cb1aafe63ab10dff9e574e0536de44",
+            "captureMethod": "Playwright 使用已验证的固定时刻采集适配器，按检查机位截取原场景。",
+            "samplingTimeSeconds": 2.7,
+            "view": {
+              "camera": [
+                8.4,
+                3.1,
+                11.7
+              ],
+              "target": [
+                -0.5,
+                1.95,
+                0.55
+              ]
+            },
+            "originalArtworkSha256": "16ca20bc8f0e136b834e1b2e44e0bd7275c84871aee89f593225dc7651708859",
+            "originalSourceRef": "captures-sync/a/derivative/index.html"
+          }
+        },
+        {
+          "key": "kimi-creator-web3d-b-washer-pro",
+          "path": "/articles/creator-comparisons-20261107/kimi-creator-web3d-b-washer-pro.jpg",
+          "width": 1280,
+          "height": 720,
+          "bytes": 182475,
+          "sha256": "8030212b7197e47ad16db15f341a7f42bfcf4b6a923aa9769e635bd56659b691",
+          "altZh": "K3.1 Pro 洗衣机内件近景",
+          "altEn": "K3.1 Pro washer interior close-up",
+          "provenance": {
+            "zh": "复用已审阅文章的原作检查截图；保留该次检查的时刻和机位，原始采集说明可由来源记录追溯。",
+            "en": "Reused original-artifact inspection capture from the reviewed article, preserving its inspection time and camera; the original capture record is traceable."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/web3d-washer-b.png",
+              "sha256": "eaf708e0c0860e2184bf3fc36a3328c66209f6444c4d460d102dc0ba310469a3",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "reencode",
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "creator-web3d",
+          "roundId": "kimi",
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "captureProof": {
+            "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/evidence.json",
+            "sha256": "7edad9a3f7a7e86ed16b9e82938a29a653cb1aafe63ab10dff9e574e0536de44",
+            "captureMethod": "Playwright 使用已验证的固定时刻采集适配器，按检查机位截取原场景。",
+            "samplingTimeSeconds": 2.7,
+            "view": {
+              "azimuth": 0.26,
+              "polar": 1.45,
+              "radius": 13.999999999999998,
+              "target": [
+                0,
+                2.25,
+                -0.25
+              ]
+            },
+            "originalArtworkSha256": "a193150497c1fef7876547f34a063efd295037b68fabcf614bf63819b0e6e4c9",
+            "originalSourceRef": "captures-sync/b/derivative/index.html"
+          }
+        },
+        {
+          "key": "kimi-creator-web3d-a-jellyfish-k3",
+          "path": "/articles/creator-comparisons-20261107/kimi-creator-web3d-a-jellyfish-k3.jpg",
+          "width": 1280,
+          "height": 720,
+          "bytes": 109631,
+          "sha256": "9c02c568daf4923e02d167dee85643c6ecd9f5f0ddfe7054c8f17eddd8ab36aa",
+          "altZh": "K3 水母触须与墙面细节",
+          "altEn": "K3 jellyfish tentacle and wall detail",
+          "provenance": {
+            "zh": "复用已审阅文章的原作检查截图；保留该次检查的时刻和机位，原始采集说明可由来源记录追溯。",
+            "en": "Reused original-artifact inspection capture from the reviewed article, preserving its inspection time and camera; the original capture record is traceable."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/web3d-jellyfish-a.png",
+              "sha256": "976abec4f3c91d02046e0794cd09f7f66ddcce117840560649f8f69cc6947d24",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "reencode",
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "creator-web3d",
+          "roundId": "kimi",
+          "slot": "a",
+          "modelId": "k3",
+          "captureProof": {
+            "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/evidence.json",
+            "sha256": "7edad9a3f7a7e86ed16b9e82938a29a653cb1aafe63ab10dff9e574e0536de44",
+            "captureMethod": "Playwright 使用已验证的固定时刻采集适配器，按检查机位截取原场景。",
+            "samplingTimeSeconds": 1.2,
+            "view": {
+              "camera": [
+                15,
+                8.6,
+                2.1
+              ],
+              "target": [
+                8.35,
+                7,
+                -3.65
+              ]
+            },
+            "originalArtworkSha256": "16ca20bc8f0e136b834e1b2e44e0bd7275c84871aee89f593225dc7651708859",
+            "originalSourceRef": "captures-sync/a/derivative/index.html"
+          }
+        },
+        {
+          "key": "kimi-creator-web3d-a-fish-k3",
+          "path": "/articles/creator-comparisons-20261107/kimi-creator-web3d-a-fish-k3.jpg",
+          "width": 1280,
+          "height": 720,
+          "bytes": 167670,
+          "sha256": "93a8304bffd48ac72783e9b8ad0f2eb1145e4f2b4fa64b9b1b24c5dd7c4f04c2",
+          "altZh": "K3 前景鱼造型",
+          "altEn": "K3 foreground fish",
+          "provenance": {
+            "zh": "复用已审阅文章的原作检查截图；保留该次检查的时刻和机位，原始采集说明可由来源记录追溯。",
+            "en": "Reused original-artifact inspection capture from the reviewed article, preserving its inspection time and camera; the original capture record is traceable."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/web3d-fish-a.png",
+              "sha256": "19f3dae803e46e7058b2870e86ca7fbf63a2e0ab5d0a0487a52d6993a727e6ab",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "reencode",
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "creator-web3d",
+          "roundId": "kimi",
+          "slot": "a",
+          "modelId": "k3",
+          "captureProof": {
+            "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-editorial-20261106/captures/editorial/evidence.json",
+            "sha256": "7edad9a3f7a7e86ed16b9e82938a29a653cb1aafe63ab10dff9e574e0536de44",
+            "captureMethod": "复用该比较留存的原机位截图。",
+            "samplingTimeSeconds": null,
+            "view": null,
+            "originalArtworkSha256": "19f3dae803e46e7058b2870e86ca7fbf63a2e0ab5d0a0487a52d6993a727e6ab",
+            "originalSourceRef": "captures/a/web3d-front.png"
+          }
+        }
+      ]
+    },
+    "kimi-creator-webapp": {
+      "id": "kimi-creator-webapp",
+      "caseId": "creator-webapp",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-creator-webapp-a-initial",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-webapp-a-initial.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 43235,
+              "sha256": "3fa910e2cd0e04b04b15e8c69c844ccec1c9fc32c7de05297b79d21236990f30",
+              "altZh": "Kimi K3 · 旅行行李清单初始页面",
+              "altEn": "Kimi K3 · Travel packing list, initial page",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/captures/a/webapp-front.png",
+                  "sha256": "f83d9512b23df9f137d95de320c299305ba70c5834e58424ab1607b2ac87eeb0",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            },
+            {
+              "key": "kimi-creator-webapp-a-after-actions",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-webapp-a-after-actions.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 40780,
+              "sha256": "b6911c5ee159af2ea8c55d766079ed5c17693c0ffc5e3d723d0525cddf2e7dbd",
+              "altZh": "Kimi K3 · 添加雨伞、勾选充电器、删除相机后的页面",
+              "altEn": "Kimi K3 · Page after adding an umbrella, checking the charger and deleting the camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/captures/a/webapp-after-actions.png",
+                  "sha256": "ec315e3138d55cbc673b0111ad5aa2b3f24dfe65659c4f6b8b783000a947ef5d",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-creator-webapp-b-initial",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-webapp-b-initial.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 343257,
+              "sha256": "74bc52f6164bc9fc2e65f889b61110a46d88e25eadc3a6e78b88d13c1512e1c6",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 旅行行李清单初始页面",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Travel packing list, initial page",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/captures/b/webapp-front.png",
+                  "sha256": "f012228dda109d9ce64557f3b622879cbf416835f2975202aa33da655b9a1b7d",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "kimi-creator-webapp-b-after-actions",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-webapp-b-after-actions.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 233735,
+              "sha256": "a43be3b2e8653ee05b7fef7d76fa094bd7ddaeede8f48eeb802e12d2de015b3f",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 添加雨伞、勾选充电器、删除相机后的页面",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Page after adding an umbrella, checking the charger and deleting the camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/captures/b/webapp-after-actions.png",
+                  "sha256": "5f7323b7df66579a1b43375838704b7f2920338b916f34767108678f6c29f9aa",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "kimi-svg-dashboard": {
+      "id": "kimi-svg-dashboard",
+      "caseId": "svg-dashboard",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-svg-dashboard-a-chart",
+              "path": "/articles/creator-comparisons-20261107/kimi-svg-dashboard-a-chart.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 47582,
+              "sha256": "41620f11cd650cf814017d4d3a4be1451a852811ffc4761056f3f3126c32fecd",
+              "altZh": "Kimi K3 · 季度营收 SVG 图表",
+              "altEn": "Kimi K3 · Quarterly revenue SVG chart",
+              "provenance": {
+                "zh": "原始 SVG 的浏览器栅格预览，未修改图表数据或文字。",
+                "en": "Browser raster preview of the original SVG, without changes to chart data or text."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/assets/a/svg-dashboard/coordinator-preview.png",
+                  "sha256": "8451d0be5ef79274cdbbd9d589c8c8216948879630f54541b25355ab14ed87ce",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-dashboard",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-svg-dashboard-b-chart",
+              "path": "/articles/creator-comparisons-20261107/kimi-svg-dashboard-b-chart.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 51075,
+              "sha256": "7ed7c202343d71a1ea8d47824ba84af82b31d96f26b706d49dcd453915e41593",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 季度营收 SVG 图表",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Quarterly revenue SVG chart",
+              "provenance": {
+                "zh": "原始 SVG 的浏览器栅格预览，未修改图表数据或文字。",
+                "en": "Browser raster preview of the original SVG, without changes to chart data or text."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-8366a9a5886340bd/assets/b/svg-dashboard/coordinator-preview.png",
+                  "sha256": "f4f1173cdf0c2408391d14b49938ea17a190e077d26c21b36ae3f215099c2694",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-dashboard",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-8366a9a5886340bd",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "kimi-creator-handheld": {
+      "id": "kimi-creator-handheld",
+      "caseId": "creator-handheld",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-creator-handheld-a-assembled",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-handheld-a-assembled.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 61645,
+              "sha256": "c0b658e5f554c3792220473b1311cfe6e5d6491141dd33a782fe3ef8723b5d58",
+              "altZh": "Kimi K3 · 复古掌机组装原图",
+              "altEn": "Kimi K3 · Assembled retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/assets/a/creator-handheld/hero.png",
+                  "sha256": "e2f23d0df92ec22f5b7a52872713d9ece442b971a741835b85758320bfc0ce32",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            },
+            {
+              "key": "kimi-creator-handheld-a-exploded",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-handheld-a-exploded.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 82945,
+              "sha256": "3dc6842afc995e44caf65b8b716c081757499da87508efd27449b9570b2e81b1",
+              "altZh": "Kimi K3 · 复古掌机拆解原图",
+              "altEn": "Kimi K3 · Exploded retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/assets/a/creator-handheld/exploded.png",
+                  "sha256": "c2a5c3313f75f4247ad10aea8ea992481d09d141cc0e0ce408b7a3f27d79491a",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "kimi-k3-vs-k31pro-new-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-creator-handheld-b-assembled",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-handheld-b-assembled.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 107949,
+              "sha256": "135fa095b2081bee388adf4150350c310eaa66ee7de9dcd8cc357d5956aab300",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 复古掌机组装原图",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Assembled retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/assets/b/creator-handheld/hero.png",
+                  "sha256": "cfb0087f6669d6b2c95f80eee1c16a089f72db83133d007ab79949b41aa6bf5f",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "kimi-creator-handheld-b-exploded",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-handheld-b-exploded.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 100578,
+              "sha256": "cdb4e62398b5d650934ac3765c7cfc9bb215142401fbbfbd136d973736abf95c",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 复古掌机拆解原图",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Exploded retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/assets/b/creator-handheld/exploded.png",
+                  "sha256": "9a2237cbf4bef69510ff5f85833857ae489d0786a5377e0a6e7d5ab424e3e917",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "kimi-k3-vs-k31pro-new-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "kimi-creator-spot-difference": {
+      "id": "kimi-creator-spot-difference",
+      "caseId": "creator-spot-difference",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-creator-spot-difference-a-marked-pair",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-spot-difference-a-marked-pair.png",
+              "width": 1600,
+              "height": 796,
+              "bytes": 1745437,
+              "sha256": "04c37982877aa3b9d102dd918abc1f2830f4c7000f368d37b3986f374f3db062",
+              "altZh": "Kimi K3 · 按模型答复标注的图 A（左）与图 B（右）",
+              "altEn": "Kimi K3 · Image A (left) and B (right), marked from the model answer",
+              "provenance": {
+                "zh": "原始题图加上按冻结答复坐标绘制的定位框；左右分别为图 A、图 B。仅展示定位，不把定位框当成变化方向正确的证明。",
+                "en": "Original task images with boxes drawn from frozen answer coordinates; A is left and B is right. Boxes show localization, not correctness of the stated change direction."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/captures/a/spot-difference-4db554294d996c88/answer-a.png",
+                  "sha256": "122385caebaf56d4ef34cbcbb0b225c87904dd7d5e4aaacce04c8223e1a7cd5e",
+                  "width": 1254,
+                  "height": 1254
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/captures/a/spot-difference-4db554294d996c88/answer-b.png",
+                  "sha256": "d1d5b72ec0819597b415bb9d4bedf0ba6ba2ca0ff5e7bccd54e86d30dc7a7edc",
+                  "width": 1254,
+                  "height": 1254
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "answer-a.png",
+                  "answer-b.png"
+                ],
+                "timestampsSeconds": null,
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-spot-difference",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "kimi-k3-vs-k31pro-new-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-creator-spot-difference-b-marked-pair",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-spot-difference-b-marked-pair.png",
+              "width": 1600,
+              "height": 796,
+              "bytes": 1750616,
+              "sha256": "f801998b2194e0ad5594a1622bf463a7bd3a6afd93afea7d556d311ae8108d36",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 按模型答复标注的图 A（左）与图 B（右）",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Image A (left) and B (right), marked from the model answer",
+              "provenance": {
+                "zh": "原始题图加上按冻结答复坐标绘制的定位框；左右分别为图 A、图 B。仅展示定位，不把定位框当成变化方向正确的证明。",
+                "en": "Original task images with boxes drawn from frozen answer coordinates; A is left and B is right. Boxes show localization, not correctness of the stated change direction."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/captures/b/spot-difference-6d4bd7e9f4c355c2/answer-a.png",
+                  "sha256": "5c35f24a49d16ffdff0295215d189fe896955436ceff5fcad7ed8d4b536ef2f2",
+                  "width": 1254,
+                  "height": 1254
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/kimi-k3-vs-k31pro-new-20261106/captures/b/spot-difference-6d4bd7e9f4c355c2/answer-b.png",
+                  "sha256": "2cd4ac79e275dee9f2133da94f3bebc63cf65f775ee959bd64cb472c7cfb7984",
+                  "width": 1254,
+                  "height": 1254
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "answer-a.png",
+                  "answer-b.png"
+                ],
+                "timestampsSeconds": null,
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-spot-difference",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "kimi-k3-vs-k31pro-new-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "kimi-creator-pagoda": {
+      "id": "kimi-creator-pagoda",
+      "caseId": "creator-pagoda",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-creator-pagoda-a-scene",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-pagoda-a-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 94479,
+              "sha256": "c67cb0aa7fd99747abd6ee2953d10a4956a103cd3637e06aa35e3d663b31ef42",
+              "altZh": "Kimi K3 · 五层宝塔寺院原作初始机位",
+              "altEn": "Kimi K3 · Five-storey pagoda, original opening camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/b/web3d-front.png",
+                  "sha256": "8da5529eb971b1ffac3ed506c5ba95328012226c077eeb9712fcf3697796a4f7",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-pagoda",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            },
+            {
+              "key": "kimi-creator-pagoda-a-side",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-pagoda-a-side.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 94815,
+              "sha256": "5e1969d95f3096636ad4c8eefd7bc8343b540d3b851b5eaac18ba14e6573888a",
+              "altZh": "Kimi K3 · 五层宝塔寺院原作约 6 秒画面",
+              "altEn": "Kimi K3 · Five-storey pagoda, original capture at about 6 seconds",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/b/web3d-middle.png",
+                  "sha256": "332cb3aa792a95b53ff02915a7238bfc4d55a3d6d6ed6f6e6aed71c6b20a0468",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-pagoda",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "b"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-creator-pagoda-b-scene",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-pagoda-b-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 194401,
+              "sha256": "9c3b69ab6a9388e7bd52a05e3141fbc64f7430bc4e95e1d64fa0c99b9b9b1d70",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 五层宝塔寺院原作初始机位",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Five-storey pagoda, original opening camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/a/web3d-front.png",
+                  "sha256": "001dd96f1eb4ee5fce82deeaba3fe532785628c29d8eb1d175c08a406f8c101a",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-pagoda",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "kimi-creator-pagoda-b-side",
+              "path": "/articles/creator-comparisons-20261107/kimi-creator-pagoda-b-side.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 194325,
+              "sha256": "43294bcfe583b0066da47fa3829f5f539f189a139d7b764798bf5704b72dd108",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 五层宝塔寺院原作约 6 秒画面",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Five-storey pagoda, original capture at about 6 seconds",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/a/web3d-middle.png",
+                  "sha256": "ffcff26081abc8c520204879a02311d9c8ca20ca7b1298bd249cdb96cdf01b6b",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-pagoda",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "a"
+        }
+      ],
+      "details": []
+    },
+    "kimi-svg-pelican": {
+      "id": "kimi-svg-pelican",
+      "caseId": "svg-pelican",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-svg-pelican-a-static",
+              "path": "/articles/creator-comparisons-20261107/kimi-svg-pelican-a-static.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 101380,
+              "sha256": "965e9cd6f96f0cb0931afdd89773b97228cefae3711ba3fe6f70a27693243d16",
+              "altZh": "Kimi K3 · 静态鹈鹕骑车 SVG",
+              "altEn": "Kimi K3 · Static pelican bicycle SVG",
+              "provenance": {
+                "zh": "原始静态 SVG 的栅格预览，保留原作几何和线条。",
+                "en": "Raster preview of the original static SVG, preserving authored geometry and strokes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/b/pelican-preview.png",
+                  "sha256": "e0a7429fa92746337fb37baf9b4fe387db6b75bd14f0855a25eb866dea0b3bff",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3"
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "b"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-svg-pelican-b-static",
+              "path": "/articles/creator-comparisons-20261107/kimi-svg-pelican-b-static.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 191991,
+              "sha256": "0942439629537728a35e4c1ebe7ef032cbf7eb9725712894b280e0000378040e",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 静态鹈鹕骑车 SVG",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Static pelican bicycle SVG",
+              "provenance": {
+                "zh": "原始静态 SVG 的栅格预览，保留原作几何和线条。",
+                "en": "Raster preview of the original static SVG, preserving authored geometry and strokes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/a/pelican-preview.png",
+                  "sha256": "9a15f574231901c412cf32c549cc7cd67a4c13b1d903d31404a33a3102d06b81",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "a"
+        }
+      ],
+      "details": []
+    },
+    "kimi-svg-pelican-animation": {
+      "id": "kimi-svg-pelican-animation",
+      "caseId": "svg-pelican-animation",
+      "roundId": "kimi",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "k3",
+          "images": [
+            {
+              "key": "kimi-svg-pelican-animation-a-t0-t1-t2",
+              "path": "/articles/creator-comparisons-20261107/kimi-svg-pelican-animation-a-t0-t1-t2.png",
+              "width": 1600,
+              "height": 396,
+              "bytes": 120469,
+              "sha256": "99d69369ad8b21938912f1a1f39e8298f3e94aff00669100c25c936a1d2df8b6",
+              "altZh": "Kimi K3 · 从左至右为动画 0、1、2 秒的同步采样",
+              "altEn": "Kimi K3 · Synchronized samples at 0, 1 and 2 seconds, left to right",
+              "provenance": {
+                "zh": "从未改动作品的原生 SMIL 同步采集 PNG 取第 0、25、50 帧（25 fps），从左至右为 0、1、2 秒。静态连续帧只用于展示姿态变化。",
+                "en": "Frames 0, 25 and 50 from native SMIL synchronized PNG capture (25 fps), sampling unchanged artwork at 0, 1 and 2 seconds. This still strip only illustrates pose changes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/b/frames/000000.png",
+                  "sha256": "8ea917e42e7140ced0a05d6baae32ecaa29533abd9f6144c85e15a4c9aee0a22",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/b/frames/000025.png",
+                  "sha256": "8f1495de2f6a4699378cac04b818f172118954803eefd6708d886984c7afa415",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/b/frames/000050.png",
+                  "sha256": "ecf2b7cdd8f5d3fc097ee6354f58f071b96abfbe8c771ff71cddb123b039fc0f",
+                  "width": 800,
+                  "height": 600
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "000000.png",
+                  "000025.png",
+                  "000050.png"
+                ],
+                "timestampsSeconds": [
+                  0,
+                  1,
+                  2
+                ],
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican-animation",
+              "roundId": "kimi",
+              "slot": "a",
+              "modelId": "k3",
+              "captureProof": {
+                "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/b/capture.json",
+                "sha256": "d171ca6c083f1ec2a4431143fff6f199a5005e05801e4a37e2d11c97bf738d0c",
+                "sourceArtworkHashes": {
+                  "animation.svg": "8847b25ae53789755797671421b19baa692abfc3bd2de74324162aba179da60b",
+                  "src/gen_svg.py": "77e045404edc8f5a5b8f1202067076dbe287e04165277858ce30c7beb6939817"
+                }
+              }
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "b"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "kimi-svg-pelican-animation-b-t0-t1-t2",
+              "path": "/articles/creator-comparisons-20261107/kimi-svg-pelican-animation-b-t0-t1-t2.png",
+              "width": 1600,
+              "height": 396,
+              "bytes": 145796,
+              "sha256": "138bf54ad8558d4c3066fffc9c4a4475012554a75d9a88aa1aa9a89f8862b951",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 从左至右为动画 0、1、2 秒的同步采样",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Synchronized samples at 0, 1 and 2 seconds, left to right",
+              "provenance": {
+                "zh": "从未改动作品的原生 SMIL 同步采集 PNG 取第 0、25、50 帧（25 fps），从左至右为 0、1、2 秒。静态连续帧只用于展示姿态变化。",
+                "en": "Frames 0, 25 and 50 from native SMIL synchronized PNG capture (25 fps), sampling unchanged artwork at 0, 1 and 2 seconds. This still strip only illustrates pose changes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/a/frames/000000.png",
+                  "sha256": "ebecb38827cb4d7f8d066715353d4187476fd686e71211466cf95604e9fee1e4",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/a/frames/000025.png",
+                  "sha256": "556e8fc8c0ce22324d4f7c3a7c0430f219dd980c112be5eb15ca1fb750b8a6f0",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/a/frames/000050.png",
+                  "sha256": "a32c11bb4847457f999125b800e4cb7564f6d2b093c0a6da163c6fe119e9bd0f",
+                  "width": 800,
+                  "height": 600
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "000000.png",
+                  "000025.png",
+                  "000050.png"
+                ],
+                "timestampsSeconds": [
+                  0,
+                  1,
+                  2
+                ],
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican-animation",
+              "roundId": "kimi",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed",
+              "captureProof": {
+                "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures-sync/svg-pelican-animation/a/capture.json",
+                "sha256": "3f114f6aa585c57679315f27c67c995809c74b648f60173ca8b4f94783d78838",
+                "sourceArtworkHashes": {
+                  "animation.svg": "0b35fe85efc2663dc8d04c79757f08f8f72b678550c75e38c355c1cc98c47dec"
+                }
+              }
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "a"
+        }
+      ],
+      "details": []
+    },
+    "hy4-bookshelf": {
+      "id": "hy4-bookshelf",
+      "caseId": "bookshelf",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-bookshelf-a-800mm",
+              "path": "/articles/creator-comparisons-20261107/hy4-bookshelf-a-800mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 56382,
+              "sha256": "6acb04a8b6c89c85973dd4eab8227688985901cc7d5cc0156933f14947afe3c3",
+              "altZh": "腾讯 Hy4 正式版 · 800 毫米书架，模型原始渲染",
+              "altEn": "Tencent Hy4 · 800 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/a/bookshelf/final_800mm.png",
+                  "sha256": "7af78c4b34db16769219b9758a81c47a6f752737c8a55b5e8ff0aea1af106702",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            },
+            {
+              "key": "hy4-bookshelf-a-1000mm",
+              "path": "/articles/creator-comparisons-20261107/hy4-bookshelf-a-1000mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 58652,
+              "sha256": "51040f264fffe606f30b30efc7c524b5481dd66abf1622fdd137232b834f3e2b",
+              "altZh": "腾讯 Hy4 正式版 · 1000 毫米书架，模型原始渲染",
+              "altEn": "Tencent Hy4 · 1000 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/a/bookshelf/wide_1000mm.png",
+                  "sha256": "429b83bfde58856c9fa580d1e4b2fb6e2f71f250331b393a1884ab19a803fe64",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-bookshelf-b-800mm",
+              "path": "/articles/creator-comparisons-20261107/hy4-bookshelf-b-800mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 55730,
+              "sha256": "465441ff3d0b8300b53276a29a9b022e1d880dd6c9af3b63922f8e4bfa6d114b",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 800 毫米书架，模型原始渲染",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · 800 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/b/bookshelf/final.png",
+                  "sha256": "17c826bb983c7c5e368225e8ec73e052bc2f7736ffb0d4700963eb79fa49b40c",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "hy4-bookshelf-b-1000mm",
+              "path": "/articles/creator-comparisons-20261107/hy4-bookshelf-b-1000mm.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 61164,
+              "sha256": "52a549f8abf5e3cfb890548f8cf9c1f1b39ac82f1d9a7723144fb06bdc3b719b",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 1000 毫米书架，模型原始渲染",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · 1000 mm bookshelf, original model render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/b/bookshelf/wide.png",
+                  "sha256": "b1c78a43cc649b787ef5a04848d1f50bf45dd7d3b4d819ff53e0d47d51a35c2d",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "bookshelf",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "hy4-creator-web3d": {
+      "id": "hy4-creator-web3d",
+      "caseId": "creator-web3d",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-creator-web3d-a-scene",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-web3d-a-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 271551,
+              "sha256": "e329ebb50a02676edbf540d3bef31f306aea17c2b6d73667a75397e6efac6ed3",
+              "altZh": "腾讯 Hy4 正式版 · 海底洗衣店原作初始机位",
+              "altEn": "Tencent Hy4 · Underwater laundromat, original opening camera",
+              "provenance": {
+                "zh": "原作浏览器截图，保留作者初始机位；不宣称两作机位对齐。",
+                "en": "Original browser capture preserving the authored opening camera; camera alignment is not claimed."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/web3d-front.png",
+                  "sha256": "3a4455f4eadd84e29a16ec2ed2ec432e0fe7bca5eb678c6a2817ed08d6cc2fda",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-web3d",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-creator-web3d-b-scene",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-web3d-b-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 155650,
+              "sha256": "4fc31307150a8bb3d74a589980a5653898b57b9ecfddae5c4745cb8c894e2bd0",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 海底洗衣店原作初始机位",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Underwater laundromat, original opening camera",
+              "provenance": {
+                "zh": "原作浏览器截图，保留作者初始机位；不宣称两作机位对齐。",
+                "en": "Original browser capture preserving the authored opening camera; camera alignment is not claimed."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/web3d-front.png",
+                  "sha256": "aa865228e55bf3c0f2611f008c2f1a177c6053d7eadf808176a861c8c4703ea4",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-web3d",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": [
+        {
+          "key": "hy4-creator-web3d-a-washer-detail",
+          "path": "/articles/creator-comparisons-20261107/hy4-creator-web3d-a-washer-detail.jpg",
+          "width": 704,
+          "height": 396,
+          "bytes": 118635,
+          "sha256": "5517b64ab04f19288796dec0b59775b26b25eb01028c30ae89cefd353ca2cbf0",
+          "altZh": "Hy4 三台洗衣机原作细节",
+          "altEn": "Hy4 original three-washer detail",
+          "provenance": {
+            "zh": "裁切原作浏览器截图以放大细节，不增补或修复作品内容。",
+            "en": "Cropped original browser capture to enlarge details; no artifact content is added or repaired."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/web3d-front.png",
+              "sha256": "3a4455f4eadd84e29a16ec2ed2ec432e0fe7bca5eb678c6a2817ed08d6cc2fda",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "crop",
+            "cropBox": [
+              304,
+              198,
+              1008,
+              594
+            ],
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "creator-web3d",
+          "roundId": "hy4",
+          "slot": "a",
+          "modelId": "tencent/hy4"
+        },
+        {
+          "key": "hy4-creator-web3d-b-washer-detail",
+          "path": "/articles/creator-comparisons-20261107/hy4-creator-web3d-b-washer-detail.jpg",
+          "width": 512,
+          "height": 288,
+          "bytes": 56872,
+          "sha256": "e50803c18f4af206a3e8c76465dc0d6dab4533d467ea9787ee47aa572bdf917f",
+          "altZh": "K3.1 Pro 洗衣机、凳子与置物架原作细节",
+          "altEn": "K3.1 Pro original washer, stool and storage detail",
+          "provenance": {
+            "zh": "裁切原作浏览器截图以放大细节，不增补或修复作品内容。",
+            "en": "Cropped original browser capture to enlarge details; no artifact content is added or repaired."
+          },
+          "sources": [
+            {
+              "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/web3d-middle.png",
+              "sha256": "523da117a18300bbe31fb6463a42666f1a98c0cc7b57dbfc18bb6a004aa93531",
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "transform": {
+            "colorChanges": false,
+            "artworkChanges": false,
+            "kind": "crop",
+            "cropBox": [
+              382,
+              224,
+              894,
+              512
+            ],
+            "downsampled": false,
+            "targetMaximumDimension": 1600,
+            "encoding": "JPEG",
+            "quality": 90,
+            "chromaSubsampling": "4:4:4"
+          },
+          "caseId": "creator-web3d",
+          "roundId": "hy4",
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed"
+        }
+      ]
+    },
+    "hy4-creator-webapp": {
+      "id": "hy4-creator-webapp",
+      "caseId": "creator-webapp",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-creator-webapp-a-initial",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-webapp-a-initial.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 428023,
+              "sha256": "33c4d604a1e5affd45fd2852c6ccaa97f7ca53a0040a8cb284af67f436b67dd6",
+              "altZh": "腾讯 Hy4 正式版 · 旅行行李清单初始页面",
+              "altEn": "Tencent Hy4 · Travel packing list, initial page",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/webapp-front.png",
+                  "sha256": "3b3c3e4390f7a78f85337eaf9779fd8ec2e4fd1eabd7728ae0d7d43bb773d90f",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            },
+            {
+              "key": "hy4-creator-webapp-a-after-actions",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-webapp-a-after-actions.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 435665,
+              "sha256": "51c224866d0fc3ede1267742f32cf57a60fc838c4102ed2b56ab4efda5126483",
+              "altZh": "腾讯 Hy4 正式版 · 添加雨伞、勾选充电器、删除相机后的页面",
+              "altEn": "Tencent Hy4 · Page after adding an umbrella, checking the charger and deleting the camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/webapp-after-actions.png",
+                  "sha256": "64056fb8b1719110f1b29b45d8d0ccdd0666c3e148653177ad1159fb9d62c167",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-creator-webapp-b-initial",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-webapp-b-initial.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 343257,
+              "sha256": "74bc52f6164bc9fc2e65f889b61110a46d88e25eadc3a6e78b88d13c1512e1c6",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 旅行行李清单初始页面",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Travel packing list, initial page",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/webapp-front.png",
+                  "sha256": "f012228dda109d9ce64557f3b622879cbf416835f2975202aa33da655b9a1b7d",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "hy4-creator-webapp-b-after-actions",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-webapp-b-after-actions.png",
+              "width": 1440,
+              "height": 900,
+              "bytes": 233735,
+              "sha256": "a43be3b2e8653ee05b7fef7d76fa094bd7ddaeede8f48eeb802e12d2de015b3f",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 添加雨伞、勾选充电器、删除相机后的页面",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Page after adding an umbrella, checking the charger and deleting the camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/webapp-after-actions.png",
+                  "sha256": "5f7323b7df66579a1b43375838704b7f2920338b916f34767108678f6c29f9aa",
+                  "width": 1440,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-webapp",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "hy4-svg-dashboard": {
+      "id": "hy4-svg-dashboard",
+      "caseId": "svg-dashboard",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-svg-dashboard-a-chart",
+              "path": "/articles/creator-comparisons-20261107/hy4-svg-dashboard-a-chart.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 58725,
+              "sha256": "ae487d17b06aa80fb17916a909fedba9414b26c9493ade4c9253bcad35c65cb7",
+              "altZh": "腾讯 Hy4 正式版 · 季度营收 SVG 图表",
+              "altEn": "Tencent Hy4 · Quarterly revenue SVG chart",
+              "provenance": {
+                "zh": "原始 SVG 的浏览器栅格预览，未修改图表数据或文字。",
+                "en": "Browser raster preview of the original SVG, without changes to chart data or text."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/a/svg-dashboard/coordinator-preview.png",
+                  "sha256": "c2fe05f719156f5c99a55450f843d1a558c1f570bc2f85060d0cb990c2fd7d5d",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-dashboard",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-svg-dashboard-b-chart",
+              "path": "/articles/creator-comparisons-20261107/hy4-svg-dashboard-b-chart.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 51075,
+              "sha256": "7ed7c202343d71a1ea8d47824ba84af82b31d96f26b706d49dcd453915e41593",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 季度营收 SVG 图表",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Quarterly revenue SVG chart",
+              "provenance": {
+                "zh": "原始 SVG 的浏览器栅格预览，未修改图表数据或文字。",
+                "en": "Browser raster preview of the original SVG, without changes to chart data or text."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/b/svg-dashboard/coordinator-preview.png",
+                  "sha256": "f4f1173cdf0c2408391d14b49938ea17a190e077d26c21b36ae3f215099c2694",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-dashboard",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "hy4-creator-handheld": {
+      "id": "hy4-creator-handheld",
+      "caseId": "creator-handheld",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-creator-handheld-a-assembled",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-handheld-a-assembled.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 91426,
+              "sha256": "93febab6993e4f23d3f668ad4890cbdc66fedf185ee8bb9c5fa956b18206b522",
+              "altZh": "腾讯 Hy4 正式版 · 复古掌机组装原图",
+              "altEn": "Tencent Hy4 · Assembled retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/a/creator-handheld/hero.png",
+                  "sha256": "84244997f547fedea25088ebd3af33fa5cef2a83b4c365284f0cfa67136c67c0",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            },
+            {
+              "key": "hy4-creator-handheld-a-exploded",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-handheld-a-exploded.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 99866,
+              "sha256": "57fdb6f34da17a6dd55f6edaf6786b77a71b608c10f57dfcbbfdb3725bf20a06",
+              "altZh": "腾讯 Hy4 正式版 · 复古掌机拆解原图",
+              "altEn": "Tencent Hy4 · Exploded retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/a/creator-handheld/exploded.png",
+                  "sha256": "5493c464ff0f07decfdf5324e203ccafb3427682e0c484821acec91d52a31c19",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-creator-handheld-b-assembled",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-handheld-b-assembled.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 107949,
+              "sha256": "135fa095b2081bee388adf4150350c310eaa66ee7de9dcd8cc357d5956aab300",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 复古掌机组装原图",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Assembled retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/b/creator-handheld/hero.png",
+                  "sha256": "cfb0087f6669d6b2c95f80eee1c16a089f72db83133d007ab79949b41aa6bf5f",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "hy4-creator-handheld-b-exploded",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-handheld-b-exploded.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 100578,
+              "sha256": "cdb4e62398b5d650934ac3765c7cfc9bb215142401fbbfbd136d973736abf95c",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 复古掌机拆解原图",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Exploded retro handheld, original render",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/assets/b/creator-handheld/exploded.png",
+                  "sha256": "9a2237cbf4bef69510ff5f85833857ae489d0786a5377e0a6e7d5ab424e3e917",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-handheld",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "hy4-creator-spot-difference": {
+      "id": "hy4-creator-spot-difference",
+      "caseId": "creator-spot-difference",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-creator-spot-difference-a-marked-pair",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-spot-difference-a-marked-pair.png",
+              "width": 1600,
+              "height": 796,
+              "bytes": 1748161,
+              "sha256": "0a577e0a4a5a0c58f410eb21ae5d95c35f8a27a8f646cb63d4363961cd55be71",
+              "altZh": "腾讯 Hy4 正式版 · 按模型答复标注的图 A（左）与图 B（右）",
+              "altEn": "Tencent Hy4 · Image A (left) and B (right), marked from the model answer",
+              "provenance": {
+                "zh": "原始题图加上按冻结答复坐标绘制的定位框；左右分别为图 A、图 B。仅展示定位，不把定位框当成变化方向正确的证明。",
+                "en": "Original task images with boxes drawn from frozen answer coordinates; A is left and B is right. Boxes show localization, not correctness of the stated change direction."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/spot-difference-fa91786d83ac0df4/answer-a.png",
+                  "sha256": "ffa1da9fdbf91ca8576c287e8e1e9b06fabca452ce4f2769a93191f40b0497e0",
+                  "width": 1254,
+                  "height": 1254
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/spot-difference-fa91786d83ac0df4/answer-b.png",
+                  "sha256": "9dc953c007fffa3a243bb158093c2a304a0239254f58eb77d9b55b24255fdbab",
+                  "width": 1254,
+                  "height": 1254
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "answer-a.png",
+                  "answer-b.png"
+                ],
+                "timestampsSeconds": null,
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-spot-difference",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-creator-spot-difference-b-marked-pair",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-spot-difference-b-marked-pair.png",
+              "width": 1600,
+              "height": 796,
+              "bytes": 1750616,
+              "sha256": "f801998b2194e0ad5594a1622bf463a7bd3a6afd93afea7d556d311ae8108d36",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 按模型答复标注的图 A（左）与图 B（右）",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Image A (left) and B (right), marked from the model answer",
+              "provenance": {
+                "zh": "原始题图加上按冻结答复坐标绘制的定位框；左右分别为图 A、图 B。仅展示定位，不把定位框当成变化方向正确的证明。",
+                "en": "Original task images with boxes drawn from frozen answer coordinates; A is left and B is right. Boxes show localization, not correctness of the stated change direction."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/spot-difference-910536307be398e0/answer-a.png",
+                  "sha256": "5c35f24a49d16ffdff0295215d189fe896955436ceff5fcad7ed8d4b536ef2f2",
+                  "width": 1254,
+                  "height": 1254
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/spot-difference-910536307be398e0/answer-b.png",
+                  "sha256": "2cd4ac79e275dee9f2133da94f3bebc63cf65f775ee959bd64cb472c7cfb7984",
+                  "width": 1254,
+                  "height": 1254
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "answer-a.png",
+                  "answer-b.png"
+                ],
+                "timestampsSeconds": null,
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "creator-spot-difference",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "hy4-creator-pagoda": {
+      "id": "hy4-creator-pagoda",
+      "caseId": "creator-pagoda",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [],
+          "unavailable": true,
+          "status": "no_artifact",
+          "reason": {
+            "zh": "本轮未收到 Hy4 宝塔作品；接口返回 refusal，不据此推断具体原因。",
+            "en": "No Hy4 pagoda artifact was received. The interface returned refusal; no specific cause is inferred."
+          }
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-creator-pagoda-b-scene",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-pagoda-b-scene.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 194401,
+              "sha256": "9c3b69ab6a9388e7bd52a05e3141fbc64f7430bc4e95e1d64fa0c99b9b9b1d70",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 五层宝塔寺院原作初始机位",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Five-storey pagoda, original opening camera",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/a/web3d-front.png",
+                  "sha256": "001dd96f1eb4ee5fce82deeaba3fe532785628c29d8eb1d175c08a406f8c101a",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-pagoda",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            },
+            {
+              "key": "hy4-creator-pagoda-b-side",
+              "path": "/articles/creator-comparisons-20261107/hy4-creator-pagoda-b-side.jpg",
+              "width": 1280,
+              "height": 720,
+              "bytes": 194325,
+              "sha256": "43294bcfe583b0066da47fa3829f5f539f189a139d7b764798bf5704b72dd108",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 五层宝塔寺院原作约 6 秒画面",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Five-storey pagoda, original capture at about 6 seconds",
+              "provenance": {
+                "zh": "冻结模型作品的原始渲染或浏览器截图。",
+                "en": "Original render or browser capture of the frozen model artifact."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/compare-70ab6fa0d1e24620/captures/a/web3d-middle.png",
+                  "sha256": "ffcff26081abc8c520204879a02311d9c8ca20ca7b1298bd249cdb96cdf01b6b",
+                  "width": 1280,
+                  "height": 720
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "JPEG",
+                "quality": 90,
+                "chromaSubsampling": "4:4:4"
+              },
+              "caseId": "creator-pagoda",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "compare-70ab6fa0d1e24620",
+          "sourceSlot": "a"
+        }
+      ],
+      "details": []
+    },
+    "hy4-svg-pelican": {
+      "id": "hy4-svg-pelican",
+      "caseId": "svg-pelican",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-svg-pelican-a-static",
+              "path": "/articles/creator-comparisons-20261107/hy4-svg-pelican-a-static.png",
+              "width": 1200,
+              "height": 800,
+              "bytes": 264687,
+              "sha256": "5f0390d231b4049421bfc880ad1115e62d5590fcf61705607967cc4d4d16737a",
+              "altZh": "腾讯 Hy4 正式版 · 静态鹈鹕骑车 SVG",
+              "altEn": "Tencent Hy4 · Static pelican bicycle SVG",
+              "provenance": {
+                "zh": "原始静态 SVG 的栅格预览，保留原作几何和线条。",
+                "en": "Raster preview of the original static SVG, preserving authored geometry and strokes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/a/pelican-preview.png",
+                  "sha256": "41de5fda56e1004582a3e6b719ac762347c7857768a71d1e29050814d7ac8852",
+                  "width": 1200,
+                  "height": 800
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-svg-pelican-b-static",
+              "path": "/articles/creator-comparisons-20261107/hy4-svg-pelican-b-static.png",
+              "width": 1200,
+              "height": 900,
+              "bytes": 191991,
+              "sha256": "0942439629537728a35e4c1ebe7ef032cbf7eb9725712894b280e0000378040e",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 静态鹈鹕骑车 SVG",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Static pelican bicycle SVG",
+              "provenance": {
+                "zh": "原始静态 SVG 的栅格预览，保留原作几何和线条。",
+                "en": "Raster preview of the original static SVG, preserving authored geometry and strokes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures/b/pelican-preview.png",
+                  "sha256": "9a15f574231901c412cf32c549cc7cd67a4c13b1d903d31404a33a3102d06b81",
+                  "width": 1200,
+                  "height": 900
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "reencode",
+                "downsampled": false,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed"
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    },
+    "hy4-svg-pelican-animation": {
+      "id": "hy4-svg-pelican-animation",
+      "caseId": "svg-pelican-animation",
+      "roundId": "hy4",
+      "panels": [
+        {
+          "slot": "a",
+          "modelId": "tencent/hy4",
+          "images": [
+            {
+              "key": "hy4-svg-pelican-animation-a-t0-t1-t2",
+              "path": "/articles/creator-comparisons-20261107/hy4-svg-pelican-animation-a-t0-t1-t2.png",
+              "width": 1600,
+              "height": 396,
+              "bytes": 210239,
+              "sha256": "ed85539c8622ec5c635c0117bcf3ca93e4003283f03ab5b815b0c2f559f69c83",
+              "altZh": "腾讯 Hy4 正式版 · 从左至右为动画 0、1、2 秒的同步采样",
+              "altEn": "Tencent Hy4 · Synchronized samples at 0, 1 and 2 seconds, left to right",
+              "provenance": {
+                "zh": "从未改动作品的原生 SMIL 同步采集 PNG 取第 0、25、50 帧（25 fps），从左至右为 0、1、2 秒。静态连续帧只用于展示姿态变化。",
+                "en": "Frames 0, 25 and 50 from native SMIL synchronized PNG capture (25 fps), sampling unchanged artwork at 0, 1 and 2 seconds. This still strip only illustrates pose changes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/a/frames/000000.png",
+                  "sha256": "a2b26bdc3f65c147f895345a0ba1140cdbeeb5a6072079b844e1e9007aa560c0",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/a/frames/000025.png",
+                  "sha256": "8274630597e25c796d2780ee5344790c548ab05f91d99632a07b6e5c3f9c6152",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/a/frames/000050.png",
+                  "sha256": "66afdade894f3a1363245e4f07e8f119ee70cbed808f43f3bb131b0e2361449b",
+                  "width": 800,
+                  "height": 600
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "000000.png",
+                  "000025.png",
+                  "000050.png"
+                ],
+                "timestampsSeconds": [
+                  0,
+                  1,
+                  2
+                ],
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican-animation",
+              "roundId": "hy4",
+              "slot": "a",
+              "modelId": "tencent/hy4",
+              "captureProof": {
+                "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/a/capture.json",
+                "sha256": "3bce6587871fe1a599562d281fe92a2c9ec9d1adc04315fb5564cebbea931118",
+                "sourceArtworkHashes": {
+                  "README.txt": "ff76adf8556ca25e263b25991c05c29ef3df9c4df2c0b0f861fbb1fff2f51447",
+                  "animation.svg": "87243a923fc791469682f5365561c4ac30524def7a02b767c652326b8b3c2b70",
+                  "make_animation.py": "1e1de8268c68cefdf15482ece862172e044901f9d62e1ca995dd71b22c444a18"
+                }
+              }
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "a"
+        },
+        {
+          "slot": "b",
+          "modelId": "k3.1-pro-highspeed",
+          "images": [
+            {
+              "key": "hy4-svg-pelican-animation-b-t0-t1-t2",
+              "path": "/articles/creator-comparisons-20261107/hy4-svg-pelican-animation-b-t0-t1-t2.png",
+              "width": 1600,
+              "height": 396,
+              "bytes": 146823,
+              "sha256": "371972d1a87608d4bc6cec40f431167fb2bc3562ac4159407d5c177ba3895a54",
+              "altZh": "Kimi K3.1 Pro（Highspeed） · 从左至右为动画 0、1、2 秒的同步采样",
+              "altEn": "Kimi K3.1 Pro (Highspeed) · Synchronized samples at 0, 1 and 2 seconds, left to right",
+              "provenance": {
+                "zh": "从未改动作品的原生 SMIL 同步采集 PNG 取第 0、25、50 帧（25 fps），从左至右为 0、1、2 秒。静态连续帧只用于展示姿态变化。",
+                "en": "Frames 0, 25 and 50 from native SMIL synchronized PNG capture (25 fps), sampling unchanged artwork at 0, 1 and 2 seconds. This still strip only illustrates pose changes."
+              },
+              "sources": [
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/b/frames/000000.png",
+                  "sha256": "52792030ad01268b0df87c70061efc7fba352b4408426572e4cc2e3123770409",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/b/frames/000025.png",
+                  "sha256": "556e8fc8c0ce22324d4f7c3a7c0430f219dd980c112be5eb15ca1fb750b8a6f0",
+                  "width": 800,
+                  "height": 600
+                },
+                {
+                  "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/b/frames/000050.png",
+                  "sha256": "a32c11bb4847457f999125b800e4cb7564f6d2b093c0a6da163c6fe119e9bd0f",
+                  "width": 800,
+                  "height": 600
+                }
+              ],
+              "transform": {
+                "colorChanges": false,
+                "artworkChanges": false,
+                "kind": "contact-strip",
+                "direction": "left-to-right",
+                "gapPixels": 8,
+                "frameOrder": [
+                  "000000.png",
+                  "000025.png",
+                  "000050.png"
+                ],
+                "timestampsSeconds": [
+                  0,
+                  1,
+                  2
+                ],
+                "downsampled": true,
+                "targetMaximumDimension": 1600,
+                "encoding": "PNG",
+                "lossless": true
+              },
+              "caseId": "svg-pelican-animation",
+              "roundId": "hy4",
+              "slot": "b",
+              "modelId": "k3.1-pro-highspeed",
+              "captureProof": {
+                "sourceRef": "output/local-eval-library/comparisons/hy4-vs-kimi-k31pro-20261106/captures-sync/svg-pelican-animation/b/capture.json",
+                "sha256": "be3fd99dfd878c4da7bde6b149c999518a839749e14494c5caed811b8240f71c",
+                "sourceArtworkHashes": {
+                  "animation.svg": "0b35fe85efc2663dc8d04c79757f08f8f72b678550c75e38c355c1cc98c47dec"
+                }
+              }
+            }
+          ],
+          "sourceComparisonId": "hy4-vs-kimi-k31pro-20261106",
+          "sourceSlot": "b"
+        }
+      ],
+      "details": []
+    }
+  }
+}

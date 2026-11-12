@@ -133,6 +133,7 @@ export default async function Hy4CreativeReview({ params }: Props) {
     }))}
 
     <section id="model-introduction" className="scroll-mt-6">
+      <p><Link href={localizedPath("/guides/kimi-hy4-creator-comparison", locale)}>{en ? "New illustrated report — Hy4 versus Kimi K3.1 Pro Highspeed on the same creator tasks" : "新增图文报告 · 混元 4 与 Kimi K3.1 Pro 高速版的同题作品对照"}</Link></p>
       <h2>{en ? "Meet Tencent Hy4" : "认识腾讯 Hy4"}</h2>
       <div className="my-4 flex items-center gap-4 rounded-xl border border-line bg-white p-5">
         <Image src={logo} width={64} height={64} alt={en ? "Tencent Hunyuan logo" : "腾讯混元标识"} unoptimized className="h-16 w-16" />

@@ -202,6 +202,9 @@ export default async function ModelPage({
       </section>
       <section>
         <h2>{en ? "Standard test evidence" : "标准实测证据"}</h2>
+        {["kimi-k3", "kimi-k3-1-pro", "tencent-hy4", "hy4"].includes(slug) && <p>
+          <Link href={h("/guides/kimi-hy4-creator-comparison")}>{en ? "Read the illustrated Kimi K3 / K3.1 Pro Highspeed / Hy4 hands-on comparison" : "查看 Kimi K3、K3.1 Pro 高速版与混元 4 的实测图文对照"}</Link>
+        </p>}
         {!reports.length ? (
           <p>
             {en

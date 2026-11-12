@@ -30,6 +30,8 @@ import openTopicCompare from "@/public/evaluations/kimi-vs-minimax-open-topic.js
 import croutonAlphaCreative from "@/public/evaluations/crouton-alpha-creative.json";
 import geminiFlashCreative from "@/public/evaluations/gemini-3-8-flash-creative.json";
 import geminiArgonCreative from "@/public/evaluations/gemini-4-argon-creative.json";
+import creatorComparisons from "@/public/articles/creator-comparisons-20261107.json";
+import creatorComparisonFigures from "@/public/articles/creator-comparisons-20261107/manifest.json";
 import longcatReview from "@/public/evaluations/longcat-2-5-20261026.json";
 import longcatSupplement from "@/public/evaluations/longcat-2-5-20261026-supplement.json";
 import longcatSources from "@/public/evaluations/longcat-2-5/sources.json";
@@ -369,6 +371,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(longcatReleaseData.updatedAt), changeFrequency: "weekly", priority: 0.9,
       images: [`${base}/articles/longcat-2-5-release/longcat-logo.svg`, ...longcatReleaseVisual.official.map(image => `${base}${image.path}`), ...longcatReleaseData.cases.flatMap(item => item.media.flatMap(media => media.type === "image" ? [`${base}${media.path}`] : media.posterPath ? [`${base}${media.posterPath}`] : []))],
       videos: longcatReleaseData.cases.flatMap(item => item.media.filter(media => media.type === "video" && media.posterPath).map(media => ({ title: item.titleEn, description: media.captionEn, thumbnail_loc: `${base}${media.posterPath}`, content_loc: `${base}${media.path}` }))),
+    }),
+    ...allLocales("/guides/kimi-hy4-creator-comparison", {
+      lastModified: new Date(creatorComparisons.publishedAt), changeFrequency: "monthly", priority: 0.9,
+      images: [...new Set(Object.values(creatorComparisonFigures.figures as Record<string, {
+        panels: { images: { path: string }[] }[]; details?: { path: string }[];
+      }>).flatMap(figure => [
+        ...figure.panels.flatMap(panel => panel.images), ...(figure.details ?? []),
+      ]).map(image => `${base}${image.path}`))],
     }),
     ...dynamicRoutes,
     ...sourceProfiles,

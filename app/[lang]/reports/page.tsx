@@ -43,7 +43,7 @@ export default async function Reports({
           ? "Original tests from the Hong Kong endpoint. Community submissions are shown separately on the community leaderboard."
           : "来自香港测量节点的原创测试。社区自报数据单独展示，不作为标准报告的证据。"
       }
-      updatedAt={[reports[0]?.publishedAt.slice(0, 10) ?? "", "2026-11-04"].sort().at(-1)}
+      updatedAt={[reports[0]?.publishedAt.slice(0, 10) ?? "", "2026-11-07"].sort().at(-1)}
     >
       {!reports.length && (
         <p role="status">
@@ -91,6 +91,10 @@ export default async function Reports({
       ))}
       <section>
         <h2>{en ? "Creative model reviews" : "创作模型评测"}</h2>
+        <article className="mb-4 rounded-lg border border-line bg-card p-5">
+          <h3 className="text-lg font-bold text-ink"><Link href={localizedPath("/guides/kimi-hy4-creator-comparison", locale)}>{en ? "Kimi K3, K3.1 Pro Highspeed and Hy4 — two illustrated comparisons" : "Kimi K3、K3.1 Pro 高速版与混元 4 · 两轮图文对照"}</Link></h3>
+          <p className="mt-2">{en ? "2026-11-07 · Nine tasks per round with paired original screenshots, enlarged details, author commentary and a short summary. Hy4’s three pagoda refusals remain visible." : "2026-11-07 · 每轮九题，以原作截图、细节特写、作者点评和简短总结呈现。混元 4 的三次宝塔拒绝记录单列。"}</p>
+        </article>
         <article className="rounded-lg border border-line bg-card p-5">
           <h3 className="text-lg font-bold text-ink"><Link href={localizedPath("/guides/nemotron-3-5-super-vl-creative", locale)}>{en ? "NVIDIA Nemotron 3.5 Super VL: Blender, knowledge video and SVG" : "NVIDIA Nemotron 3.5 Super VL：Blender、知识视频与 SVG"}</Link></h3>
           <p className="mt-2">{en ? "2026-11-04 · Eleven tasks through the exact OpenRouter free route, with actual artifacts, source files, individual checks and delivery limitations. Official benchmark figures are shown separately." : "2026-11-04 · 通过精确 OpenRouter 免费路由执行 11 项任务，展示真实作品、源码、逐项检查与交付限制；官方跑分原图区分展示。"}</p>

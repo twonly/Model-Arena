@@ -80,6 +80,7 @@ export default async function KimiCreativePage({ params }: Props) {
 <summary className="cursor-pointer font-bold text-ink">{en ? "Test details, original answers and sources" : "测试详情、原始回答与来源"}</summary>
 <div className="mt-5 space-y-7">
 <p><Link href={localizedPath("/guides/kimi-k3-1-pro", locale)}>{en ? "Read the model review: access, pricing, text, code and SVG tests" : "查看模型完整评测：入口、价格、文本、代码与 SVG"}</Link></p>
+<p><Link href={localizedPath("/guides/kimi-hy4-creator-comparison", locale)}>{en ? "New illustrated report — K3 versus K3.1 Pro Highspeed, followed by Hy4 on the same creator tasks" : "新增图文报告 · K3 对比 K3.1 Pro 高速版，再看混元 4 的同题表现"}</Link></p>
 <section id="creative-resources" className="scroll-mt-6 border-t border-line pt-8">
       <h2>{en ? "Production techniques and audio" : "制作技巧与音频"}</h2>
       <p>{en ? "The useful ideas are a storyboard tied to a shared time axis, deliberate framing and motion, deterministic rendering, and checks across every scene and transition. Narration is optional. These resources can inform that workflow. Re-rendering a ready-made template is a separate pipeline check, not an independently generated model result." : "值得借鉴的是分镜共用时间轴、明确的取景与运动、可重复渲染，以及覆盖每个镜头和转场的检查；旁白是可选项。以下资源可以帮助搭建制作流程；把现成模板重新渲染，只能证明管线可运行，不能冒充模型独立创作成绩。"}</p>
