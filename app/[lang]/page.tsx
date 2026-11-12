@@ -50,6 +50,7 @@ export default async function Landing({
             ["/arena", en ? "Compare" : "对比"],
             ["/models", en ? "Models" : "模型"],
             ["/reports", en ? "Reports" : "报告"],
+            ["/tools/keepchat", en ? "KeepChat" : "留存插件"],
             ["/pricing", en ? "Pricing" : "价格"],
           ].map(([path, label]) => (
             <Link key={path} href={h(path)}>

@@ -11,6 +11,7 @@ export function SiteFooter() {
   if (/^\/(arena|me|r)(\/|$)/.test(pathname)) return null;
   const en = locale === "en";
   const links = [
+    ["/tools/keepchat", en ? "KeepChat · ChatGPT exporter" : "留存 · ChatGPT 对话导出"],
     ["/providers/orcarouter", "OrcaRouter"],
     ["/about", en ? "About" : "关于我们"],
     ["/contact", en ? "Contact" : "联系我们"],
