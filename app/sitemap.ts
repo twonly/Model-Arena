@@ -110,7 +110,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ) => LOCALES.map((locale) => localizedEntry(pathname, locale, rest));
 
   const staticRoutes: MetadataRoute.Sitemap = [
-    ...allLocales("/tools/keepchat", { lastModified: new Date("2026-11-12T00:00:00Z"), changeFrequency: "monthly", priority: 0.8, images: [`${base}/keepchat/moon-ramen.webp`] }),
+    ...allLocales("/tools/keepchat", { lastModified: new Date("2026-11-13T00:00:00Z"), changeFrequency: "monthly", priority: 0.8, images: [`${base}/keepchat/moon-ramen.webp`] }),
     ...allLocales("/", { changeFrequency: "weekly", priority: 1 }),
     ...allLocales("/arena", { changeFrequency: "weekly", priority: 0.9 }),
     ...allLocales("/stats", {

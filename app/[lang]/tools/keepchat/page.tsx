@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = normalizeLocale((await params).lang) ?? DEFAULT_LOCALE;
   const { title, description } = pageCopy(locale === "en");
   const meta = infoMetadata(locale, KEEPCHAT.path, title, description);
-  return { ...meta, title: { absolute: title }, keywords: ["ChatGPT exporter", "ChatGPT 对话导出", "ChatGPT export with images", "KeepChat", "ChatGPT HTML PDF Markdown", "Chrome extension"], robots: { index: true, follow: true }, openGraph: { ...meta.openGraph, type: "website", siteName: "KeepChat · TOKRACE", images: [{ url: "/keepchat/og.png", width: 1200, height: 630, alt: title }] }, twitter: { card: "summary_large_image", title, description, images: ["/keepchat/og.png"] } };
+  return { ...meta, title: { absolute: title }, keywords: ["ChatGPT exporter", "ChatGPT 对话导出", "ChatGPT 长对话导出", "export long ChatGPT conversations", "ChatGPT export with images", "KeepChat", "ChatGPT HTML PDF Markdown", "Chrome extension"], robots: { index: true, follow: true }, openGraph: { ...meta.openGraph, type: "website", siteName: "KeepChat · TOKRACE", images: [{ url: "/keepchat/og.png", width: 1200, height: 630, alt: title }] }, twitter: { card: "summary_large_image", title, description, images: ["/keepchat/og.png"] } };
 }
 
 export default async function KeepChatPage({ params }: Props) {
@@ -22,7 +22,7 @@ export default async function KeepChatPage({ params }: Props) {
   const url = `${BRAND.url}${localizedPath(KEEPCHAT.path, locale)}`;
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "WebPage", "@id": `${url}#page`, url, name: copy.title, description: copy.description, inLanguage: locale, dateModified: KEEPCHAT.updated, isPartOf: { "@id": `${BRAND.url}/#website` }, mainEntity: { "@id": `${url}#app` } },
-    { "@type": "SoftwareApplication", "@id": `${url}#app`, name: "KeepChat · 留存", url, description: copy.description, applicationCategory: "BrowserApplication", operatingSystem: "Chrome 120+; Chromium Edge", softwareVersion: KEEPCHAT.version, isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, downloadUrl: KEEPCHAT.download, screenshot: `${BRAND.url}/keepchat/workbench.png`, image: `${BRAND.url}/keepchat/icon.png`, license: `${KEEPCHAT.github}/blob/main/LICENSE`, sameAs: [KEEPCHAT.github], featureList: ["Offline HTML export", "Markdown export", "Browser PDF printing", "Image embedding and screenshot fallback", "Multi-turn conversation preview"] },
+    { "@type": "SoftwareApplication", "@id": `${url}#app`, name: "KeepChat · 留存", url, description: copy.description, applicationCategory: "BrowserApplication", operatingSystem: "Chrome 120+; Chromium Edge", softwareVersion: KEEPCHAT.version, isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, downloadUrl: KEEPCHAT.download, screenshot: `${BRAND.url}/keepchat/workbench.png`, image: `${BRAND.url}/keepchat/icon.png`, license: `${KEEPCHAT.github}/blob/main/LICENSE`, sameAs: [KEEPCHAT.github], featureList: ["Offline HTML export", "Markdown export", "Browser PDF printing", "Image embedding and screenshot fallback", "Multi-turn conversation preview", "Scrolling and per-round deduplication for virtualized long conversations"] },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "TOKRACE", item: `${BRAND.url}${localizedPath("/", locale)}` }, { "@type": "ListItem", position: 2, name: "KeepChat", item: url }] },
     { "@type": "FAQPage", mainEntity: questions.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
@@ -41,6 +41,7 @@ export default async function KeepChatPage({ params }: Props) {
         <p className={styles.heroDescription}>{en ? "The idea. The image. The follow-up that made it click. Save your ChatGPT conversation as an offline file, ready to read and share." : "灵感、图片，还有让答案更好的那次追问。把 ChatGPT 对话保存成一份离线文件，保留原文与排版，随时回看，轻松分享。"}</p>
         <div className={styles.actions}><a className={styles.primary} href="#install">{en ? "Get KeepChat — free" : "免费安装留存"}<span aria-hidden="true">↗</span></a><a className={styles.textLink} href="#demo">{en ? "Read a real example" : "先读一段真实示例"}<span aria-hidden="true">↓</span></a></div>
         <p className={styles.heroNote}>{en ? "Chrome 120+ · No API key · MIT licensed" : "Chrome 120+ · 无需 API Key · MIT 开源"}</p>
+        <a className={styles.releaseNote} href="#long-conversations"><strong>{en ? `v${KEEPCHAT.version} · Better long-conversation exports` : `v${KEEPCHAT.version} · 长对话导出增强`}</strong><span>{en ? "Handles ChatGPT unloading offscreen messages →" : "应对 ChatGPT 自动卸载屏幕外内容 →"}</span></a>
       </div>
       <figure className={styles.heroArt}><div className={styles.paperLabel}><span>KEEPSAKE / 001</span><span>{en ? "A FICTIONAL MOON NOODLE SHOP" : "一段虚构的月球面馆奇遇"}</span></div><img src="/keepchat/moon-ramen.webp" width="1536" height="864" fetchPriority="high" alt={en ? "ChatGPT-generated illustration of a capybara serving ramen in a cozy moon café, with Earth outside the window" : "ChatGPT 生成的水豚店长插画：温暖的月球面馆，窗外是蓝色地球"} /><figcaption><span>{en ? "Even a ramen shop on the Moon deserves a record." : "连月球上的拉面店，也值得好好记录。"}</span><span aria-hidden="true">✳</span></figcaption></figure>
     </section>
@@ -54,15 +55,15 @@ export default async function KeepChatPage({ params }: Props) {
       <MoodMenu en={en} />
     </section>
 
-    <section className={styles.features}>
+    <section className={styles.features} id="long-conversations">
       <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>02 / KEEP THE CONTEXT.</p><h2>{en ? "Save the thinking,\nnot just the last answer." : "从第一句提问，\n留到最后一次恍然大悟。"}</h2></div><p>{en ? "A useful record keeps the context together. Start with the page you are reading, review what was captured, and choose how to share it." : "一份有用的记录，需要上下文。就从你正在读的页面开始，核对保存结果，再选择合适的分享方式。"}</p></div>
       <div className={styles.featureGrid}>{(en ? [
-        ["01", "The whole conversation flow", "Collect rendered messages in the current branch, including multiple turns and accessible shared pages."],
+        ["01", "Built for long-chat unloading", "ChatGPT unloads offscreen messages in long conversations. KeepChat scrolls through the current branch, collects each round and deduplicates remounted messages, so your starting position does not define the export."],
         ["02", "Images have a second chance", "Embed readable originals. For eligible visible images, try a cropped screenshot when fetching fails. Report what is missing."],
         ["03", "Preview before it leaves", "Check desktop and mobile layouts. Readable table columns, selectable text, code and an optional source link."],
         ["04", "A file that stays yours", "Share one HTML file. No KeepChat account for you or the reader. The extension processes conversations locally."],
       ] : [
-        ["01", "追问也在，同一份记录里", "自动滚动收集当前分支的已呈现消息，支持多轮对话与可访问的分享页。"],
+        ["01", "应对 ChatGPT 长对话自动卸载", "对话过长时，ChatGPT 会卸载屏幕外的消息。留存自动滚动扫描当前分支，逐轮收集、合并并去重，避免只导出当前位置加载的片段。"],
         ["02", "图片，多一次保存机会", "优先内嵌可读取的原图；读取失败时，尝试裁取页面上可见的图片。缺失内容会明确提示。"],
         ["03", "先确认，再发送", "桌面与手机预览、可选择的文字、代码与表格。宽表格可以在内部左右滚动。"],
         ["04", "一份文件，留在你手中", "HTML 可以离线阅读和分享，双方都不需要留存账号。插件在本机处理对话。"],
@@ -71,18 +72,18 @@ export default async function KeepChatPage({ params }: Props) {
     </section>
 
     <section className={styles.section} id="install">
-      <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>03 / MAKE ROOM FOR GOOD IDEAS.</p><h2>{en ? "Your next good conversation,\nready to keep." : "下一段好对话，\n就从留存开始。"}</h2></div><p>{en ? "Version 1.0.4 · Free and open source. Chrome Web Store submission is under review; install the GitHub release in the meantime." : "当前版本 1.0.4，免费开源。Chrome 应用商店正在审核，现可通过 GitHub 发布包安装。"}</p></div>
-      <div className={styles.installGrid}><div className={styles.installCard}><img src="/keepchat/icon.png" width="66" height="66" alt="" /><h3>{en ? "KeepChat for Chrome" : "留存 · Chrome 插件"}</h3><p>{en ? "Chrome 120+ and Chromium Edge. No build tools, subscriptions or API keys." : "适用于 Chrome 120+ 与 Chromium Edge，无需构建、订阅或 API Key。"}</p><a className={styles.primary} href={KEEPCHAT.download}>{en ? "Download v1.0.4 ZIP" : "下载 v1.0.4 安装包"}<span aria-hidden="true">↓</span></a><a className={styles.textLink} href={KEEPCHAT.github} target="_blank" rel="noopener noreferrer">{en ? "Source code & release notes ↗" : "查看源码与版本说明 ↗"}</a></div>
+      <div className={styles.sectionHeading}><div><p className={styles.eyebrow}>03 / MAKE ROOM FOR GOOD IDEAS.</p><h2>{en ? "Your next good conversation,\nready to keep." : "下一段好对话，\n就从留存开始。"}</h2></div><p>{en ? `Version ${KEEPCHAT.version} · Free and open source. The Chrome Web Store offers reviewed releases; download the latest ZIP from GitHub to get this update immediately.` : `当前版本 ${KEEPCHAT.version}，免费开源。Chrome 商店提供审核通过的版本；立即体验最新增强功能，可下载 GitHub 安装包。`}</p></div>
+      <div className={styles.installGrid}><div className={styles.installCard}><img src="/keepchat/icon.png" width="66" height="66" alt="" /><h3>{en ? "KeepChat for Chrome" : "留存 · Chrome 插件"}</h3><p>{en ? "Chrome 120+ and Chromium Edge. No build tools, subscriptions or API keys." : "适用于 Chrome 120+ 与 Chromium Edge，无需构建、订阅或 API Key。"}</p><a className={styles.primary} href={KEEPCHAT.download}>{en ? `Download v${KEEPCHAT.version} ZIP` : `下载 v${KEEPCHAT.version} 安装包`}<span aria-hidden="true">↓</span></a><a className={styles.textLink} href={KEEPCHAT.store} target="_blank" rel="noopener noreferrer">{en ? "Install from Chrome Web Store ↗" : "从 Chrome 商店安装 ↗"}</a><a className={styles.textLink} href={KEEPCHAT.github} target="_blank" rel="noopener noreferrer">{en ? "Source code & release notes ↗" : "查看源码与版本说明 ↗"}</a></div>
       <ol className={styles.steps}>{(en ? [
         ["Download & unzip", "Save the ZIP above, then extract it into a permanent folder."],
         ["Load the extension", "Open chrome://extensions, enable Developer mode, select Load unpacked, and choose the folder containing manifest.json."],
-        ["Open, preview, keep", "Open a finished ChatGPT conversation. Click KeepChat → 打开导出预览 (Open export preview), review the content, then save HTML."],
+        ["Scan, preview, keep", "Open a finished ChatGPT conversation. Click KeepChat → 打开导出预览 (Open export preview). Keep the source tab active while it scans; it returns to the preview when finished. Review the collected totals, then save HTML."],
       ] : [
         ["下载并解压", "将上面的 ZIP 安装包下载后，解压到一个固定文件夹。"],
         ["加载扩展", "打开 chrome://extensions，开启“开发者模式”，点击“加载已解压的扩展程序”，选择包含 manifest.json 的文件夹。"],
-        ["打开对话，预览后保存", "等待 ChatGPT 回复完成，点击留存图标 → 打开导出预览。核对内容后，保存为 HTML。"],
+        ["扫描对话，预览后保存", "等待 ChatGPT 回复完成，点击留存图标 → 打开导出预览。扫描时保持原页在前台，结束后自动返回预览；核对收集总数与内容，再保存为 HTML。"],
       ]).map(([title, text], i) => <li key={title}><span>0{i + 1}</span><div><h3>{title}</h3><p>{text}</p></div></li>)}</ol></div>
-      <p className={styles.installNote}>{en ? "Extension UI: Simplified Chinese. Conversations in other languages are supported. Keep the source tab active during screenshot capture; Esc cancels." : "截图回退时请保持原对话标签页，按 Esc 可取消。插件界面为简体中文，也可保存其他语言的对话。"}</p>
+      <p className={styles.installNote}>{en ? "Keep the source tab active throughout scanning; switching tabs stops capture with a retry prompt. Esc cancels. UI: Simplified Chinese; conversations in other languages are supported." : "整个扫描期间请保持原对话标签页在前台；中途切换标签页会停止并提示重试，按 Esc 可取消。插件界面为简体中文，也可保存其他语言的对话。"}</p>
     </section>
 
     <section className={styles.faq}><div><p className={styles.eyebrow}>A FEW GOOD QUESTIONS.</p><h2>{en ? "Before you keep it." : "你可能还想知道。"}</h2><p><a href={KEEPCHAT.privacy} target="_blank" rel="noopener noreferrer">{en ? "Read the privacy policy ↗" : "阅读完整隐私政策 ↗"}</a></p></div><div>{questions.map(([q, a]) => <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></section>

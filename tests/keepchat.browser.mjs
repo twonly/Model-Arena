@@ -26,6 +26,12 @@ try {
     assert.equal(await page.locator('meta[property="og:image"]').getAttribute('content'), 'https://www.tokrace.com/keepchat/og.png');
     assert.equal(await page.locator('link[hreflang="en"]').count(), 1);
     assert.equal(await page.locator('link[hreflang="zh-CN"]').count(), 1);
+    assert.match(await page.locator('a[href="#long-conversations"]').innerText(), /1\.0\.5/);
+    assert.match(await page.locator('#long-conversations').innerText(), lang === 'en' ? /ChatGPT unloads offscreen messages/ : /ChatGPT 长对话自动卸载/);
+    assert.equal(await page.locator('a[href="https://github.com/twonly/keepchat/releases/download/v1.0.5/keepchat-1.0.5.zip"]').count(), 1);
+    assert.equal(await page.locator('a[href="https://chromewebstore.google.com/detail/jnonapmhmcmlmbolfbagcpgjifjchgia"]').count(), 1);
+    const appSchema = await page.locator('script[type="application/ld+json"]').evaluateAll(nodes => nodes.flatMap(n => JSON.parse(n.textContent)['@graph'] ?? []).find(n => n['@type'] === 'SoftwareApplication' && n.name === 'KeepChat · 留存'));
+    assert.equal(appSchema.softwareVersion, '1.0.5');
     await page.locator('#demo').scrollIntoViewIfNeeded();
     const frame = page.frameLocator('#demo iframe');
     await frame.locator('section[aria-label="6. ChatGPT"]').waitFor({ state: 'attached' });
