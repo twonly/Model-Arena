@@ -1,5 +1,34 @@
 # Creative evaluation delivery
 
+## Railway Bucket migration, 2026-11-12
+
+Published media now lives in the private Railway bucket `tokrace-evaluation-assets`
+(`tokrace-evaluation-assets-tmiksh`, US West). Existing `/evaluations/` and
+`/articles/` URLs resolve through `/api/evaluation-assets/`; local public files
+still take precedence. `lib/evaluation-assets-manifest.json` is the allowlist of
+published paths and immutable object keys. Unlisted objects cannot be served.
+
+Videos, audio and download packages use fresh signed redirects, so their payloads
+come directly from the bucket. Downloads keep attachment headers. Other formats
+are streamed on the original origin, preserving relative links, captions and
+executable documents. HEAD, Range, content types and conditional requests are
+forwarded. Signing credentials are server-only Railway variable references:
+`EVALUATION_BUCKET_URL`, `EVALUATION_BUCKET_ACCESS_KEY_ID`, and
+`EVALUATION_BUCKET_SECRET_ACCESS_KEY`. Supabase auth/database settings are unchanged.
+
+The migration copies 706 receipt-verified public objects (1,629,067,465 bytes),
+with full SHA-256 readback and Range checks. One legacy teaser has two public URL
+aliases, giving 707 allowlisted paths. Add new published objects to the bucket,
+verify their hashes, then extend the allowlist before deploying future batches.
+
+The user explicitly excluded the 2026-10-30 Kimi/MiniMax open-topic batch after
+its 8 videos and 8 posters could not be found locally and Supabase denied retrieval
+with 402. Its existing Supabase rewrite remains; this migration does not claim
+that batch is available. Migration evidence and the original production source
+snapshot are under `output/railway-bucket-migration-20261112/`.
+
+The sections below retain the original Supabase publication provenance.
+
 The creative review is a separate bilingual page at `/guides/kimi-k3-1-pro-creative`.
 Its model evidence lives in `public/evaluations/kimi-k3-1-pro-creative.json`.
 
